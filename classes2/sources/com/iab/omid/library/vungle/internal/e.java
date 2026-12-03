@@ -1,0 +1,36 @@
+package com.iab.omid.library.vungle.internal;
+
+import android.view.View;
+import com.iab.omid.library.vungle.adsession.FriendlyObstructionPurpose;
+
+/* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+/* loaded from: /content/classes2.dex */
+public class e {
+    private final com.iab.omid.library.vungle.weakreference.a a;
+    private final String b;
+    private final FriendlyObstructionPurpose c;
+    private final String d;
+
+    public e(View view, FriendlyObstructionPurpose friendlyObstructionPurpose, String str) {
+        this.a = new com.iab.omid.library.vungle.weakreference.a(view);
+        this.b = view.getClass().getCanonicalName();
+        this.c = friendlyObstructionPurpose;
+        this.d = str;
+    }
+
+    public String a() {
+        return this.d;
+    }
+
+    public FriendlyObstructionPurpose b() {
+        return this.c;
+    }
+
+    public com.iab.omid.library.vungle.weakreference.a c() {
+        return this.a;
+    }
+
+    public String d() {
+        return this.b;
+    }
+}

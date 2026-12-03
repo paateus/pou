@@ -1,0 +1,11 @@
+package com.google.common.reflect;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Target;
+
+/* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+@Target({ElementType.METHOD, ElementType.CONSTRUCTOR, ElementType.TYPE})
+@ElementTypesAreNonnullByDefault
+/* loaded from: /content/classes2.dex */
+@interface IgnoreJRERequirement {
+}

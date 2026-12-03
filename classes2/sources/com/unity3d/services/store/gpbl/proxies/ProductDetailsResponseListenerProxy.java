@@ -1,0 +1,66 @@
+package com.unity3d.services.store.gpbl.proxies;
+
+import com.unity3d.services.core.reflection.GenericListenerProxy;
+import com.unity3d.services.store.gpbl.bridges.BillingResultBridge;
+import com.unity3d.services.store.gpbl.bridges.billingclient.v8.QueryProductDetailsResultsBridge;
+import com.unity3d.services.store.gpbl.listeners.ProductDetailsResponseListener;
+import defpackage.d50;
+import defpackage.vz0;
+import java.lang.reflect.Method;
+
+/* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+/* loaded from: /content/classes2.dex */
+public final class ProductDetailsResponseListenerProxy extends GenericListenerProxy {
+    public static final Companion Companion = new Companion(null);
+    public static final String onProductDetailsResponseMethodName = "onProductDetailsResponse";
+    private final ProductDetailsResponseListener productDetailsResponseListener;
+
+    public ProductDetailsResponseListenerProxy(ProductDetailsResponseListener productDetailsResponseListener) {
+        this.productDetailsResponseListener = productDetailsResponseListener;
+    }
+
+    private final void onPurchasesUpdated(Object obj, Object obj2) {
+        QueryProductDetailsResultsBridge queryProductDetailsResultsBridge = new QueryProductDetailsResultsBridge(obj2);
+        ProductDetailsResponseListener productDetailsResponseListener = this.productDetailsResponseListener;
+        if (productDetailsResponseListener != null) {
+            productDetailsResponseListener.onProductDetailsResponse(new BillingResultBridge(obj), queryProductDetailsResultsBridge);
+        }
+    }
+
+    public final ProductDetailsResponseListener getProductDetailsResponseListener() {
+        return this.productDetailsResponseListener;
+    }
+
+    @Override // com.unity3d.services.core.reflection.GenericListenerProxy
+    public Class<?> getProxyClass() {
+        return Companion.getProxyListenerClass();
+    }
+
+    @Override // com.unity3d.services.core.reflection.GenericListenerProxy, java.lang.reflect.InvocationHandler
+    public Object invoke(Object obj, Method method, Object[] objArr) {
+        Object obj2;
+        obj.getClass();
+        method.getClass();
+        if (!vz0.a(method.getName(), onProductDetailsResponseMethodName)) {
+            return super.invoke(obj, method, objArr);
+        }
+        if (objArr != null && (obj2 = objArr[1]) != null) {
+            onPurchasesUpdated(objArr[0], obj2);
+        }
+        return null;
+    }
+
+    /* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+    public static final class Companion {
+        public /* synthetic */ Companion(d50 d50Var) {
+            this();
+        }
+
+        public final Class<?> getProxyListenerClass() {
+            return com.android.billingclient.api.ProductDetailsResponseListener.class;
+        }
+
+        private Companion() {
+        }
+    }
+}

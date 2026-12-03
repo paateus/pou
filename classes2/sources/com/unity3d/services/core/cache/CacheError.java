@@ -1,0 +1,23 @@
+package com.unity3d.services.core.cache;
+
+/* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+/* loaded from: /content/classes2.dex */
+public enum CacheError {
+    FILE_IO_ERROR,
+    FILE_NOT_FOUND,
+    FILE_ALREADY_CACHING,
+    NOT_CACHING,
+    JSON_ERROR,
+    NO_INTERNET,
+    MALFORMED_URL,
+    NETWORK_ERROR,
+    ILLEGAL_STATE,
+    INVALID_ARGUMENT,
+    UNSUPPORTED_ENCODING,
+    FILE_STATE_WRONG,
+    CACHE_DIRECTORY_NULL,
+    CACHE_DIRECTORY_TYPE_NULL,
+    CACHE_DIRECTORY_EXISTS,
+    CACHE_DIRECTORY_DOESNT_EXIST,
+    UNKNOWN_ERROR
+}

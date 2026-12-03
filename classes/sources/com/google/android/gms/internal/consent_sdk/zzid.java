@@ -1,0 +1,25 @@
+package com.google.android.gms.internal.consent_sdk;
+
+/* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+/* loaded from: /content/classes.dex */
+public final class zzid extends zzqj implements zzrr {
+    public /* synthetic */ zzid(zzie zzieVar) {
+        super(zzif.zzb);
+    }
+
+    public final zzid l(zzhc zzhcVar) {
+        i();
+        zzif.B((zzif) this.b, zzhcVar);
+        return this;
+    }
+
+    public final zzid m(long j) {
+        i();
+        zzif.C((zzif) this.b, j);
+        return this;
+    }
+
+    private zzid() {
+        throw null;
+    }
+}

@@ -1,0 +1,76 @@
+package defpackage;
+
+import java.util.ArrayList;
+import me.pou.app.App;
+
+/* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+/* loaded from: /content/classes3.dex */
+public class nm2 extends fn1 {
+    public mm2 U;
+    public xm2 V;
+
+    /* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+    public class a extends Thread {
+        public final /* synthetic */ ArrayList a;
+        public final /* synthetic */ nm2 b;
+
+        public a(nm2 nm2Var, ArrayList arrayList) {
+            this.a = arrayList;
+            this.b = nm2Var;
+        }
+
+        @Override // java.lang.Thread, java.lang.Runnable
+        public void run() {
+            ArrayList arrayList = this.a;
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                ((rm2) ((l60) obj)).f();
+            }
+        }
+    }
+
+    public nm2(App app, zp2 zp2Var, g33 g33Var, j60 j60Var, mm2 mm2Var, xm2 xm2Var) {
+        super(app, zp2Var, g33Var, j60Var, true, mm2Var.i());
+        this.U = mm2Var;
+        this.V = xm2Var;
+    }
+
+    @Override // defpackage.fn1
+    public ArrayList R() {
+        ArrayList arrayList = new ArrayList();
+        this.V.a = new ArrayList();
+        ArrayList arrayListB = this.U.b();
+        int size = arrayListB.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayListB.get(i);
+            i++;
+            j2 j2VarH = this.V.c.h((jl2) obj);
+            this.V.a.add(j2VarH);
+            arrayList.add(new rm2(this, (qm2) j2VarH, this.V));
+        }
+        new a(this, arrayList).start();
+        return arrayList;
+    }
+
+    public boolean a(boolean z) {
+        return true;
+    }
+
+    public void o() {
+        super/*j60*/.o();
+        if (((j60) this).i) {
+            ArrayList arrayList = this.F;
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                ((rm2) ((l60) obj)).g();
+            }
+        }
+    }
+}

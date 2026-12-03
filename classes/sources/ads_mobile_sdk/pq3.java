@@ -1,0 +1,37 @@
+package ads_mobile_sdk;
+
+import com.google.android.libraries.ads.mobile.sdk.common.VideoController;
+import com.google.common.base.Splitter;
+
+/* compiled from: r8-map-id-e06013c3c2c5f053f79723289f2be90183b2118ce10452d0c1ddd61f44af8ed4 */
+/* loaded from: /content/classes.dex */
+public final class pq3 extends lt2 implements nm0 {
+    public final /* synthetic */ String a;
+    public final /* synthetic */ String b;
+    public final /* synthetic */ defpackage.kz3 c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public pq3(String str, String str2, defpackage.kz3 kz3Var, r10 r10Var) {
+        super(1, r10Var);
+        this.a = str;
+        this.b = str2;
+        this.c = kz3Var;
+    }
+
+    public final r10 create(r10 r10Var) {
+        return new pq3(this.a, this.b, this.c, r10Var);
+    }
+
+    public final Object invoke(Object obj) {
+        return create((r10) obj).invokeSuspend(j03.a);
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        xz0.f();
+        n32.b(obj);
+        Splitter splitter = f01.a;
+        f01.b("Invoking function [" + this.a + "] serially on listener [" + this.b + "]", null);
+        ((VideoController.VideoLifecycleCallbacks) this.c).onVideoPlay();
+        return j03.a;
+    }
+}
